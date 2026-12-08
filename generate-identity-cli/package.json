@@ -6,5 +6,8 @@
     "base64url": "^3",
     "commander": "^8",
     "ethers": "^6.17.0"
+  },
+  "resolutions": {
+    "**/ethers/ws": "^8.23.0"
   }
 }
